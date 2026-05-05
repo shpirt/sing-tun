@@ -1,6 +1,6 @@
 module github.com/sagernet/sing-tun
 
-go 1.24.7
+go 1.24.5
 
 require (
 	github.com/florianl/go-nfqueue/v2 v2.0.2
